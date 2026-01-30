@@ -1,0 +1,8 @@
+```text
+# Compiled binaries
+threshold
+*.o
+*.out
+
+# System files
+.DS_Store
